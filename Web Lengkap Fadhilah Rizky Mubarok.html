@@ -1,0 +1,649 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Website Pribadi Fadhilah Rizky Mubarok</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #174a7e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 5px;
+        }
+
+        /* NAVIGASI */
+
+        nav {
+            background-color: #12385e;
+            text-align: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* BAGIAN UMUM */
+
+        section {
+            padding: 40px 20px;
+            margin: 25px auto;
+            max-width: 1150px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #174a7e;
+        }
+
+        p {
+            line-height: 1.8;
+        }
+
+        /* BERANDA SLIDER */
+
+        .slider {
+            width: 90%;
+            max-width: 1100px;
+            height: 600px;
+            margin: 30px auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            background-color: #ddd;
+        }
+
+        .slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: none;
+        }
+
+        .slider img.active {
+            display: block;
+        }
+
+        .tombol {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.6);
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        .kiri {
+            left: 10px;
+        }
+
+        .kanan {
+            right: 10px;
+        }
+
+        .indikator {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .titik {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            margin: 5px;
+            background: gray;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .titik.active {
+            background: blue;
+        }
+
+        /* TENTANG */
+
+        .tentang p {
+            text-align: justify;
+            font-size: 17px;
+        }
+
+        /* KONTAK */
+
+        .kontak {
+            text-align: center;
+        }
+
+        .kontak a {
+            color: #174a7e;
+            text-decoration: none;
+        }
+
+        /* PROFIL */
+
+        .foto-profil {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #174a7e;
+        }
+
+        .identitas {
+            width: 100%;
+            max-width: 600px;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        .identitas td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .identitas td:first-child {
+            font-weight: bold;
+            width: 150px;
+        }
+
+        .video-profil {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        .media-sosial {
+            text-align: center;
+        }
+
+        .media-sosial a {
+            color: blue;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #12385e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* TAMPILAN HP */
+
+        @media screen and (max-width: 600px) {
+
+            nav {
+                padding: 12px 5px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+                font-size: 13px;
+            }
+
+            .slider {
+                width: 100%;
+                height: 350px;
+            }
+
+            section {
+                margin: 15px 10px;
+                padding: 20px 15px;
+            }
+
+            .identitas td {
+                padding: 8px 4px;
+                font-size: 14px;
+            }
+
+            .foto-profil {
+                width: 150px;
+                height: 150px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>SITUS PRAKTIKUM</h1>
+
+    <p>Website Pribadi Fadhilah Rizky Mubarok</p>
+
+</header>
+
+
+<!-- NAVIGASI -->
+
+<nav>
+
+    <a href="#beranda">Beranda</a>
+
+    <a href="#tentang">Tentang</a>
+
+    <a href="#kontak">Kontak</a>
+
+    <a href="#profil">Profil</a>
+
+</nav>
+
+
+<!-- BERANDA -->
+
+<section id="beranda">
+
+    <h2>SELAMAT DATANG DI BERANDA SAYA</h2>
+
+    <p align="center">
+
+        Selamat datang di situs praktikum Internet Dasar.
+        Berikut adalah beberapa foto yang saya tampilkan.
+
+    </p>
+
+    <div class="slider">
+
+        <img src="foto rizky1.jpeg" class="active" alt="Foto 1">
+
+        <img src="foto rizky2.jpeg" alt="Foto 2">
+
+        <img src="WhatsApp Image 2026-12-23 at 09.07.38.jpeg" alt="Foto 3">
+
+        <img src="WhatsApp Image 2026-12-23 at 09.06.53.jpeg" alt="Foto 4">
+
+        <img src="WhatsApp Image 2026-12-23 at 09.06.53 (1).jpeg" alt="Foto 5">
+
+
+        <button class="tombol kiri" onclick="sebelumnya()">
+            ❮
+        </button>
+
+        <button class="tombol kanan" onclick="berikutnya()">
+            ❯
+        </button>
+
+    </div>
+
+
+    <div class="indikator">
+
+        <span class="titik active" onclick="pilihGambar(0)"></span>
+
+        <span class="titik" onclick="pilihGambar(1)"></span>
+
+        <span class="titik" onclick="pilihGambar(2)"></span>
+
+        <span class="titik" onclick="pilihGambar(3)"></span>
+
+        <span class="titik" onclick="pilihGambar(4)"></span>
+
+    </div>
+
+</section>
+
+
+<!-- TENTANG SAYA -->
+
+<section id="tentang" class="tentang">
+
+    <h2>TENTANG SAYA</h2>
+
+    <p>
+
+        Perkenalkan, nama saya Fadhilah Rizky Mubarok.
+        Saya merupakan mahasiswa Universitas Muhammadiyah
+        Sumatera Utara (UMSU), Fakultas Ilmu Komputer dan
+        Teknologi Informasi, Program Studi Teknologi Informasi.
+
+    </p>
+
+    <p>
+
+        Saya memiliki ketertarikan dalam bidang teknologi informasi,
+        khususnya dalam mempelajari komputer, pemrograman,
+        dan pengembangan website.
+
+    </p>
+
+    <p>
+
+        Website ini dibuat sebagai salah satu bentuk latihan
+        dalam mata kuliah Internet Dasar. Melalui website ini,
+        saya belajar menggunakan HTML, CSS, dan JavaScript
+        untuk membuat halaman web yang menarik, sederhana,
+        dan mudah digunakan.
+
+    </p>
+
+    <p>
+
+        Saya berharap dapat terus mengembangkan kemampuan
+        dan pengetahuan di bidang teknologi informasi serta
+        memperoleh pengalaman baru dalam dunia pemrograman.
+
+    </p>
+
+</section>
+
+
+<!-- KONTAK -->
+
+<section id="kontak" class="kontak">
+
+    <h2>KONTAK SAYA</h2>
+
+    <p>
+
+        Jika ingin menghubungi saya, silakan melalui informasi
+        kontak berikut.
+
+    </p>
+
+    <p>
+
+        Email:
+        <a href="mailto:fadhilahrizkymubarok@gmail.com">
+            fadhilahrizkymubarok@gmail.com
+        </a>
+
+    </p>
+
+    <p>
+
+        Telepon:
+        <a href="tel:+628153029318">
+            +62 8153029318
+        </a>
+
+    </p>
+
+</section>
+
+
+<!-- PROFIL MAHASISWA -->
+
+<section id="profil">
+
+    <h2>BIODATA MAHASISWA</h2>
+
+    <center>
+
+        <img
+            src="WhatsApp Image 2026-12-23 at 09.07.38.jpeg"
+            class="foto-profil"
+            alt="Foto Fadhilah Rizky Mubarok"
+        >
+
+        <h2>FADHILAH RIZKY MUBAROK</h2>
+
+        <p>Mahasiswa Teknologi Informasi</p>
+
+    </center>
+
+    <hr>
+
+    <h2>IDENTITAS DIRI</h2>
+
+    <table class="identitas">
+
+        <tr>
+            <td>Nama</td>
+            <td>: Fadhilah Rizky Mubarok</td>
+        </tr>
+
+        <tr>
+            <td>NPM</td>
+            <td>: 2509020225</td>
+        </tr>
+
+        <tr>
+            <td>Kelas</td>
+            <td>: TIA2</td>
+        </tr>
+
+        <tr>
+            <td>Program Studi</td>
+            <td>: Teknologi Informasi</td>
+        </tr>
+
+        <tr>
+            <td>Universitas</td>
+            <td>: Universitas Muhammadiyah Sumatera Utara</td>
+        </tr>
+
+        <tr>
+            <td>Semester</td>
+            <td>: 3 (Tiga)</td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <!-- VIDEO PROFIL -->
+
+    <h2>VIDEO Rizky </h2>
+
+    <center>
+
+        <video class="video-profil" controls>
+
+            <source
+                src="WhatsApp Video 2026-12-23 at 09.06.52.mp4"
+                type="video/mp4"
+            >
+
+            Browser Anda tidak mendukung pemutar video.
+
+        </video>
+
+    </center>
+
+    <hr>
+
+    <!-- PERKENALAN -->
+
+    <h2>SEDIKIT PERKENALAN</h2>
+
+    <p>
+
+        Halo semuanya! Perkenalkan nama saya Fadhilah Rizky
+        Mubarok. Saya merupakan mahasiswa Program Studi
+        Teknologi Informasi.
+
+        Saya memiliki ketertarikan dalam dunia teknologi,
+        komputer, dan pengembangan website.
+
+        Saya senang mempelajari hal-hal baru khususnya
+        di bidang teknologi informasi.
+
+    </p>
+
+
+    <!-- CITA-CITA -->
+
+    <h2>CITA-CITA</h2>
+
+    <p>
+
+        Cita-cita saya adalah menjadi seorang programmer
+        dan ahli di bidang teknologi informasi.
+
+        Saya ingin menjadi orang sukses, membahagiakan
+        kedua orang tua, serta membanggakan keluarga.
+
+        Saya berharap ilmu yang saya pelajari dapat
+        bermanfaat bagi banyak orang.
+
+        Aamiin.
+
+    </p>
+
+    <hr>
+
+    <!-- MEDIA SOSIAL -->
+
+    <h2>MEDIA SOSIAL</h2>
+
+    <div class="media-sosial">
+
+        <p>
+
+            Instagram:
+
+            <a
+                href="https://www.instagram.com/mubarokfadhilah/"
+                target="_blank"
+                rel="noopener"
+            >
+                Kunjungi Instagram Saya
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        &copy; 2026 Fadhilah Rizky Mubarok
+    </p>
+
+    <p>
+        Website Praktikum Internet Dasar
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT SLIDER -->
+
+<script>
+
+    let nomor = 0;
+
+    const gambar = document.querySelectorAll(".slider img");
+
+    const titik = document.querySelectorAll(".titik");
+
+
+    // MENAMPILKAN GAMBAR
+
+    function tampilkanGambar(index) {
+
+        gambar[nomor].classList.remove("active");
+
+        titik[nomor].classList.remove("active");
+
+        nomor = index;
+
+        gambar[nomor].classList.add("active");
+
+        titik[nomor].classList.add("active");
+
+    }
+
+
+    // GAMBAR BERIKUTNYA
+
+    function berikutnya() {
+
+        let next = (nomor + 1) % gambar.length;
+
+        tampilkanGambar(next);
+
+    }
+
+
+    // GAMBAR SEBELUMNYA
+
+    function sebelumnya() {
+
+        let prev = (nomor - 1 + gambar.length) % gambar.length;
+
+        tampilkanGambar(prev);
+
+    }
+
+
+    // PILIH GAMBAR MELALUI TITIK
+
+    function pilihGambar(index) {
+
+        tampilkanGambar(index);
+
+    }
+
+
+    // GAMBAR BERGERAK OTOMATIS SETIAP 3 DETIK
+
+    setInterval(function() {
+
+        berikutnya();
+
+    }, 3000);
+
+
+</script>
+
+</body>
+
+</html>
